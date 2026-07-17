@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Analytics Dashboard | My Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!--================ SIDEBAR ================-->
+
+    <div class="dashboard">
+
+        <aside class="sidebar">
+
+            <h2 class="logo">
+
+                <i class="fas fa-chart-line"></i>
+
+                DashPro
+
+            </h2>
+
+            <ul>
+
+                <li class="active">
+
+                    <i class="fas fa-home"></i>
+
+                    Dashboard
+
+                </li>
+
+                <li>
+
+                    <i class="fas fa-chart-pie"></i>
+
+                    Analytics
+
+                </li>
+
+                <li>
+
+                    <i class="fas fa-shopping-cart"></i>
+
+                    Orders
+
+                </li>
+
+                <li>
+
+                    <i class="fas fa-users"></i>
+
+                    Customers
+
+                </li>
+
+                <li>
+
+                    <i class="fas fa-box"></i>
+
+                    Products
+
+                </li>
+
+                <li>
+
+                    <i class="fas fa-cog"></i>
+
+                    Settings
+
+                </li>
+
+            </ul>
+
+        </aside>
+
+        <!--================ MAIN ================-->
+
+        <div class="dashboard-content">
+
+            <header class="dashboard-header">
+
+                <div>
+
+                    <h1>
+
+                        Analytics Dashboard
+
+                    </h1>
+
+                    <p>
+
+                        Welcome back Daniel 👋
+
+                    </p>
+
+                </div>
+
+                <div class="profile">
+
+                    <img src="https://i.pravatar.cc/60" alt="profile">
+
+                </div>
+
+            </header>
+
+            <!--================ CARDS ================-->
+
+            <section class="dashboard-cards">
+
+                <div class="stat-card">
+
+                    <i class="fas fa-dollar-sign"></i>
+
+                    <h2>
+
+                        $48,590
+
+                    </h2>
+
+                    <p>
+
+                        Revenue
+
+                    </p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <i class="fas fa-users"></i>
+
+                    <h2>
+
+                        8,420
+
+                    </h2>
+
+                    <p>
+
+                        Users
+
+                    </p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <i class="fas fa-shopping-bag"></i>
+
+                    <h2>
+
+                        1,245
+
+                    </h2>
+
+                    <p>
+
+                        Orders
+
+                    </p>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <i class="fas fa-chart-line"></i>
+
+                    <h2>
+
+                        24%
+
+                    </h2>
+
+                    <p>
+
+                        Growth
+
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!--================ CHART ================-->
+
+            <section class="chart-card">
+
+                <div class="section-title">
+
+                    <h2>
+
+                        Revenue Overview
+
+                    </h2>
+
+                </div>
+
+                <div class="chart-placeholder">
+
+                    <div class="bar one"></div>
+
+                    <div class="bar two"></div>
+
+                    <div class="bar three"></div>
+
+                    <div class="bar four"></div>
+
+                    <div class="bar five"></div>
+
+                    <div class="bar six"></div>
+
+                    <div class="bar seven"></div>
+
+                </div>
+
+            </section>
+
+            <!--================ TABLE ================-->
+
+            <section class="table-card">
+
+                <h2>
+
+                    Recent Transactions
+
+                </h2>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Customer</th>
+
+                            <th>Product</th>
+
+                            <th>Status</th>
+
+                            <th>Amount</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>James</td>
+
+                            <td>Premium Plan</td>
+
+                            <td>
+
+                                <span class="success">
+
+                                    Completed
+
+                                </span>
+
+                            </td>
+
+                            <td>$250</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Sarah</td>
+
+                            <td>Business Plan</td>
+
+                            <td>
+
+                                <span class="pending">
+
+                                    Pending
+
+                                </span>
+
+                            </td>
+
+                            <td>$430</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Michael</td>
+
+                            <td>Enterprise</td>
+
+                            <td>
+
+                                <span class="success">
+
+                                    Completed
+
+                                </span>
+
+                            </td>
+
+                            <td>$990</td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>Emily</td>
+
+                            <td>Starter</td>
+
+                            <td>
+
+                                <span class="cancel">
+
+                                    Cancelled
+
+                                </span>
+
+                            </td>
+
+                            <td>$99</td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+            <!--================ TEAM ================-->
+
+            <section class="team-card">
+
+                <h2>
+
+                    Top Team Members
+
+                </h2>
+
+                <div class="team">
+
+                    <div>
+
+                        <img src="https://i.pravatar.cc/50?img=5">
+
+                        <p>David</p>
+
+                    </div>
+
+                    <div>
+
+                        <img src="https://i.pravatar.cc/50?img=15">
+
+                        <p>Grace</p>
+
+                    </div>
+
+                    <div>
+
+                        <img src="https://i.pravatar.cc/50?img=25">
+
+                        <p>John</p>
+
+                    </div>
+
+                    <div>
+
+                        <img src="https://i.pravatar.cc/50?img=35">
+
+                        <p>Mary</p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!--================ BACK BUTTON ================-->
+
+            <div class="dashboard-footer">
+
+                <a href="http://127.0.0.1:5500/projects.html" class="btn">
+
+                    ← Back to Portfolio
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
